@@ -35,7 +35,8 @@ def main():
         {"name": "GreenGuard", "atk": 4, "def": 4},
         {"name": "SolarSentry", "atk": 6, "def": 2}
     ]
-
+    
+    #5 avance
     # 4 avance
     # variables para drag and drop
     dragging_card = None      # Índice de la carta que se está arrastrando
@@ -117,9 +118,8 @@ def main():
             screen.blit(def_label, (card_rect.x + 5, card_rect.y + 45))
 
         # 4 avance: dibujar la carta arrastrada
-        # if dragging_card is not None:
-        #     card = card_hand[dragging_card]
-        #     card_rect = py
+
+            
 
         pygame.display.flip()
         clock.tick(60)
